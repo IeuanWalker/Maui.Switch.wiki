@@ -47,29 +47,29 @@ So essentially, as the knob moves from one side to the other it is just revealin
 
 
 ### Examples
-#### iOS ([xaml](/Sample/Sample/Sample/Examples/IosSwitch.xaml) / [code behind](/Sample/Sample/Sample/Examples/IosSwitch.xaml.cs))
+#### iOS ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/IosSwitch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/IosSwitch.xaml.cs))
 ![iOS example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/iOS.gif)
 
-#### Android ([xaml](/Sample/Sample/Sample/Examples/AndroidSwitch.xaml) / [code behind](/Sample/Sample/Sample/Examples/AndroidSwitch.xaml.cs))
+#### Android ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/AndroidSwitch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/AndroidSwitch.xaml.cs))
 ![Android example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Android.gif)
 
-#### Theme 1 ([xaml](/Sample/Sample/Sample/Examples/Theme1Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Theme1Switch.xaml.cs))
+#### Theme 1 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Theme1Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Theme1Switch.xaml.cs))
 ![Theme 1 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Theme1.gif)
 
-#### Theme 2 ([xaml](/Sample/Sample/Sample/Examples/Theme2Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Theme2Switch.xaml.cs))
+#### Theme 2 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Theme2Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Theme2Switch.xaml.cs))
 ![Theme 2 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Theme2.gif)
 
-#### Other 1 ([xaml](/Sample/Sample/Sample/Examples/Other1Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Other1Switch.xaml.cs))
+#### Other 1 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other1Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other1Switch.xaml.cs))
 ![Other 1 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Other1.gif)
 
-#### Other 2 ([xaml](/Sample/Sample/Sample/Examples/Other2Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Other2Switch.xaml.cs))
+#### Other 2 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other2Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other2Switch.xaml.cs))
 ![Other 2 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Other2.gif)
 
-#### Other 3 ([xaml](/Sample/Sample/Sample/Examples/Other3Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Other3Switch.xaml.cs))
+#### Other 3 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other3Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other3Switch.xaml.cs))
 ![Other 3 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Other3.gif)
 
-#### Other 4 ([xaml](/Sample/Sample/Sample/Examples/Other4Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Other4Switch.xaml.cs))
+#### Other 4 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other4Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other4Switch.xaml.cs))
 ![Other 4 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Other4.gif)
 
-#### Other 5 ([xaml](/Sample/Sample/Sample/Examples/Other5Switch.xaml) / [code behind](/Sample/Sample/Sample/Examples/Other5Switch.xaml.cs))
+#### Other 5 ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other5Switch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/Other5Switch.xaml.cs))
 ![Other 5 example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/Other5.gif)
