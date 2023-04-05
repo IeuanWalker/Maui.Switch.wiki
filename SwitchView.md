@@ -2,20 +2,20 @@ SwitchView is essentially a blank ContentView that gives you a blank canvas to d
 
 The best place to learn how to create a new switch is by looking at the [examples](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/SwitchViewExamples).
 
-### Properties
+## Properties
 | Property | What it does | Extra info |
 |---|---|---- |
 | IsToggled | A `bool` to indicate the toggled status of the switch | Default value is **false** |
 
-### Events
+## Events
 | Event | What it does 
 |---|---|
 | Toggled | Triggered when the switch is toggled |
 
-### Commands
+## Commands
 | Command | What it does 
 |---|---|
 | ToggledCommand | Triggered when the switch is toggled |
 
-### Examples
+## Examples
 Coming soon
