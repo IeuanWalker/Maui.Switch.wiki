@@ -1,15 +1,11 @@
-The best place to learn how to create a new switch is by looking at the [examples](/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples).
+SwitchView is essentially a blank ContentView that gives you a blank canvas to design any type of switch you want. It gives you the standard properties/ events and commands of a switch. It has been modified on an OS level to behave as a native switch from an accessibility POV.
 
-These are the key things to know - 
-- `BackgroundContent` is used to set the content of the switch
-- `KnobContent` is used to set the content on the knob. The content on the knob is hidden/shown by utilising the `IsClippedToBounds` property.
-So essentially, as the knob moves from one side to the other it is just revealing a different part of the content.
-- The `SwitchPanUpdate` is used transition from true to false, i.e. color fading etc. 
+The best place to learn how to create a new switch is by looking at the [examples](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/SwitchViewExampless).
 
 ### Properties
 | Property | What it does | Extra info |
 |---|---|---- |
-| IsToggled | A `bool` to indicate the togles status of the switch | Default value is **false** |
+| IsToggled | A `bool` to indicate the toggled status of the switch | Default value is **false** |
 
 ### Events
 | Event | What it does 
@@ -22,5 +18,4 @@ So essentially, as the knob moves from one side to the other it is just revealin
 | ToggledCommand | Triggered when the switch is toggled |
 
 ### Examples
-#### iOS ([xaml](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/IosSwitch.xaml) / [code behind](https://github.com/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples/IosSwitch.xaml.cs))
-![iOS example](https://github.com/IeuanWalker/Maui.Switch/blob/master/Doc/iOS.gif)
+Coming soon
