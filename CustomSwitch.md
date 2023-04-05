@@ -9,8 +9,8 @@ So essentially, as the knob moves from one side to the other it is just revealin
 ## Properties
 | Property | What it does | Extra info |
 |---|---|---- |
-| IsToggled | A `bool` to indicate the togles status of the switch | Default value is **false** |
-| ToggleAnimationDuration | Used to set the duration of the toggle animation | Default value is **100** <br> To disble the animation set the value to `0` |
+| IsToggled | A `bool` to indicate the toggled status of the switch | Default value is **false** |
+| ToggleAnimationDuration | Used to set the duration of the toggle animation | Default value is **100** <br> To disable the animation set the value to `0` |
 | HeightRequest | The Height of the switch  | Default value is **0** |
 | WidthRequest | The width of the switch  | Default value is **0** |
 | StrokeShape |  Is of type IShape, describes the shape of the switch. Learn more on [MS docs](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/border?view=net-maui-7.0) | Default is **new Rectangle()** |
