@@ -29,6 +29,10 @@ So essentially, as the knob moves from one side to the other it is just revealin
 | KnobContent | Sets the content of the knob.  <br> See [examples](/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples) for an  idea how to utilise it | Default value is **null** |
 | HorizontalKnobMargin | Adds a margin to the max distance the knob can travel | Default value is **0** |
 | KnobLimit | Used to calculate the knob position.  <br> See [examples](/IeuanWalker/Maui.Switch/tree/master/Demo/App/Controls/CustomSwitchExamples) for an  idea how to utilise it | Default value is **KnobLimitEnum.Boundary** |
+| IsEnabled | Prevents any interaction with the switch | Can update the style of the switch based on the value, you can see in the [demo app](https://github.com/IeuanWalker/Maui.Switch/blob/296bf66a0b7c16187d10ad5249b43cac70708a93/Demo/App/Controls/CustomSwitchExamples/IosSwitch.xaml#L21C9-L27C40) how I used a data trigger to change the opacity |
+| IsBusy | Use to show/ hide the `IsBusyContent` | Should also be used with the `IsEnabled` property. _Just setting `IsBusy` to true, doesn't prevent the user from interacting with it_ |
+| IsBusyContent | The content used to style the IsBusy state | You can see in the [demo app](https://github.com/IeuanWalker/Maui.Switch/blob/296bf66a0b7c16187d10ad5249b43cac70708a93/Demo/App/Controls/CustomSwitchExamples/IosSwitch.xaml#L56C9-L61C45) how I used an activity indicator. And you can see what this looks like when also used with the `IsEnabled` property in the [PR](https://github.com/IeuanWalker/Maui.Switch/pull/16) |
+
 
 ## Events
 | Event | What it does 
